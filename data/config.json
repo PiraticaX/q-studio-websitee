@@ -1,0 +1,44 @@
+{
+  "version": "1.1.1",
+  "channel": "Public preview",
+  "releaseTag": "desktop-v1.1.1",
+  "repository": "PiraticaX/Q-Studio-Website",
+  "canonical": "https://q-studio.qiris.in",
+  "contact": "info@qiris.in",
+  "formEndpoint": "https://formspree.io/f/mljnllll",
+  "formActivated": true,
+  "noticeVersion": "2026-12-16.3",
+  "assets": [
+    {
+      "id": "mac",
+      "title": "Q-Studio for Mac",
+      "platform": "macOS",
+      "architecture": "Apple Silicon",
+      "minimumOS": "macOS 13 or later",
+      "filename": "Q-Studio-1.1.1-arm64.dmg",
+      "preview": true,
+      "bytes": 227813777,
+      "sha256": "338df737c4dbb8d876cb7dc2f5c189cf55f5a43fb9f8915c1c2a0b715607ac69"
+    },
+    {
+      "id": "windows",
+      "title": "Q-Studio for Windows",
+      "platform": "Windows",
+      "architecture": "x64",
+      "minimumOS": "Windows 10 or later",
+      "filename": "Q-Studio-1.1.1-windows-x64-setup.exe",
+      "preview": true,
+      "bytes": 389103982,
+      "sha256": "8268f8f79183ee4d2596f6a5d73f2133f42d72632bf792de31a59461d4170b7f"
+    },
+    {
+      "id": "all-projects",
+      "title": "The complete 30-project library",
+      "filename": "qiris-30-project-library.zip",
+      "version": "2026.12",
+      "preview": false,
+      "bytes": 173001,
+      "sha256": "2b970c0f63bff59375c2393cbf12f268c2d540f5c363ab3b6df6e03039a560fc"
+    }
+  ]
+}
